@@ -1,0 +1,17 @@
+Found 5 worktrees · repo /home/dev/src/acme
+
+PATH         BRANCH         HEAD     WHEN     DIRTY          UPSTREAM            FLAGS
+-----------  -------------  -------  -------  -------------  ------------------  -------------------------
+acme         main           a1b2c3d  2h ago   clean          origin/main (even)  main
+acme-login   feature/login  b2c3d4e  30m ago  1 untracked    origin/main (+2)    dirty,ahead
+acme-review  (detached)     c3d4e5f  3d ago   clean          -                   detached
+acme-old     chore/docs     d4e5f6a  6mo ago  clean          none                stale,no-upstream
+acme-gone    tmp/spike      e5f6a7b  -        -              -                   missing,prunable
+
+Warnings:
+- acme-login is dirty (1 untracked)
+- acme-login is ahead 2 of origin/main
+- acme-review is detached at c3d4e5f
+- acme-old last commit was 6mo ago (threshold 14d)
+- acme-old has no upstream
+- acme-gone is missing on disk (prunable)
